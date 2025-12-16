@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">복약 도우미</string>
+    <string name="private_version">1305a2c0d7665c3884a850cf00c6f94b49141115</string>
+    <string name="presplash_color">#000000</string>
+    <string name="urlScheme">kivy</string>
+</resources>
